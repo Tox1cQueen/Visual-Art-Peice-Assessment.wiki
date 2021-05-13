@@ -14,3 +14,5 @@
 
 
 * **What each team member did -**  I made the buttons and the visuals...oh I made everything.
+
+* [Youtube Link](https://www.youtube.com/watch?v=Z2g6i88524Y&t=21s)
